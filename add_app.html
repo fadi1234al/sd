@@ -1,0 +1,63 @@
+<!-- add_app.html -->
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إضافة تطبيق جديد</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="myFunctions.js"></script>
+</head>
+<body>
+  <header>
+    <h1>إضافة تطبيق جديد</h1>
+    <nav>
+      <a href="home.html">الرئيسية</a>
+      <a href="aboutus.html">من نحن</a>
+      <a href="apps.html">التطبيقات</a>
+      <a href="add_app.html">إضافة تطبيق</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="appForm">
+      <label>اسم التطبيق (أحرف إنكليزية فقط بدون فراغات)</label>
+      <input type="text" id="appName" required>
+
+      <label>الشركة المطورة (أحرف إنكليزية فقط)</label>
+      <input type="text" id="companyName" required>
+
+      <label>رابط الموقع الإلكتروني (URL)</label>
+      <input type="url" id="appURL" required>
+
+      <label>هل التطبيق مجاني؟</label>
+      <select id="isFree">
+        <option value="Yes">نعم</option>
+        <option value="No">لا</option>
+      </select>
+
+      <label>مجال الاستخدام</label>
+      <select id="category">
+        <option value="Education">Education</option>
+        <option value="E-Commerce">E-Commerce</option>
+        <option value="Robotics">Robotics</option>
+        <option value="Healthcare">Healthcare</option>
+        <option value="Entertainment">Entertainment</option>
+      </select>
+
+      <label>شرح مختصر عن التطبيق</label>
+      <textarea id="description" required></textarea>
+
+      <div class="form-buttons">
+        <button type="button" onclick="validateAndSubmit()">إرسال</button>
+        <button type="reset">إعادة</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>
